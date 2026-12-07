@@ -22,5 +22,5 @@ print("num2 = ", num2)
 print("\nnum1 points to: ", id(num1))
 print("num2 points to: ", id(num2))
 
-# in memory, it points to different adresses now.
-# NOTE: INTEGERS are immutable.
+# in memory, num2 points to different adresses now.
+# NOTE: INTEGERS are immutable.(cannot be changed!)
