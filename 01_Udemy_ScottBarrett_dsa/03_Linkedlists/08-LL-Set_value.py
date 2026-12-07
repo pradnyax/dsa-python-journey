@@ -40,7 +40,7 @@ class LinkedList:
 
     def set_value(self, index, value):
         temp = self.get(index)
-        if temp:
+        if temp:  # if temp is not None:
             temp.value = value
             return True
         return False
@@ -56,5 +56,5 @@ my_linked_list.set_value(1, 4)
 my_linked_list.print_list()
 
 
-# NOTE: if temp != or is not None: == if temp:  on line42
+
 # this set_value() method is consize because we have used the get() method in it.

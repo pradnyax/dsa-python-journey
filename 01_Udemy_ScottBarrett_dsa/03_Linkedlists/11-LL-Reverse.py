@@ -1,4 +1,4 @@
-# reverse ==> reverse a linkedlist
+# * reverse ==> reverse a linkedlist
 # NOTE: very common interview question!
 
 
@@ -53,7 +53,7 @@ my_linked_list.append(3)
 my_linked_list.append(4)
 
 my_linked_list.print_list()
-
+print("----------------")
 my_linked_list.reverse()
 
 my_linked_list.print_list()

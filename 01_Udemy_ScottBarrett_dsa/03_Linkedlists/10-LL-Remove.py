@@ -1,4 +1,4 @@
-# remove ==> remove a node/item at a particular index
+# * remove ==> remove a node/item at a particular index
 
 
 class Node:

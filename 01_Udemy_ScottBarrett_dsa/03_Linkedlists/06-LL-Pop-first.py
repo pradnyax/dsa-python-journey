@@ -1,4 +1,4 @@
-# delete first node from head side OR delete head = pop first
+# * delete first node from head side OR delete head = pop first
 
 
 class Node:

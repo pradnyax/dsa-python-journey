@@ -1,4 +1,4 @@
-# add node at the start/head = prepend
+# * add node at the start/head = prepend
 
 
 class Node:

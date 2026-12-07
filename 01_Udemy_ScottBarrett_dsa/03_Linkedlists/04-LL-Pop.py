@@ -1,4 +1,4 @@
-# delete at the end = pop
+# * delete at the end = pop
 
 
 class Node:
@@ -32,7 +32,7 @@ class LinkedList:
 
     def pop(self):
 
-        # edge case 1 (linked list is empty)
+        # edge case 1: empty list
         if self.length == 0:
             return None
 
@@ -50,18 +50,16 @@ class LinkedList:
         self.tail.next = None  # type: ignore
         self.length -= 1
 
-        # edge case 2 (there is only 1 node in linked list)
+        # edge case 2: there is only 1 node in linked list
         if self.length == 0:
             self.head = None
             self.tail = None
 
-        return temp  # Returning the node (OR temp.value if you prefer)
+        return temp  # Returning the node (OR temp.value if you prefer for testing this)
 
 
 my_linked_list = LinkedList(1)
 my_linked_list.append(2)
-
-# my_linked_list.print_list()
 
 # (2) Items - Returns 2 Node
 print(my_linked_list.pop())

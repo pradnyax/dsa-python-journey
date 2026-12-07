@@ -1,4 +1,4 @@
-# Insert at the end = append
+# * Insert at the end = append
 
 
 class Node:
@@ -23,11 +23,11 @@ class LinkedList:
     def append(self, value):
         new_node = Node(value)
 
-        # edge case (when linked list is empty)
+        # edge case 1: Empty list
         if self.head is None:  # or if self.length == 0:
             self.head = new_node
             self.tail = new_node
-        # when items are already present in the linked list
+        # Normal case: List has 1 or More Nodes
         else:
             self.tail.next = new_node  # type: ignore
             self.tail = new_node
@@ -36,7 +36,7 @@ class LinkedList:
         self.length += 1
 
 
-my_linked_list = LinkedList(1)
+my_linked_list = LinkedList(11)
 
 my_linked_list.append(2)
 

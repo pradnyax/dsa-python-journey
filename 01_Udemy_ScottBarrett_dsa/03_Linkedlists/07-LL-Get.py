@@ -43,13 +43,13 @@ class LinkedList:
 
 
 my_linked_list = LinkedList(0)
-my_linked_list.append(1)
-my_linked_list.append(2)
+my_linked_list.append(21)
+my_linked_list.append(5)
 my_linked_list.append(3)
 
 print(my_linked_list.get(2))
 
 """
-NOTE: here, in the for loop for def get(), we have used _ instead of (i), a variable, like we normally used is because you are only supposed to put a variable there in for loop when you are planning to use it inside the for loop.
+NOTE: here, in the for loop for def get(), we have used _ instead of (i), a variable, like we normally used it because you are only supposed to put a variable there in for loop when you are planning to use it inside the for loop.
 Here we are not going to use it inside, so that's why we will use ( _ )
 """
