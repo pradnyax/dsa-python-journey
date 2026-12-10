@@ -40,5 +40,5 @@ my_dll.append(2)
 my_dll.print_list()
 
 """
-NOTE: we are going to use the append method in insert method later on, ans the insert method requires a boolean to be returned so we are going to return boolean here, (return True), so it can used in the other method.
+NOTE: we are going to use the append method in insert method later on, and the insert method requires a boolean to be returned so we are going to return boolean here, (return True), so it can used in the other method.
 """

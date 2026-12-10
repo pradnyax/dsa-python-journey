@@ -1,4 +1,4 @@
-# insert(index, value) ==> Creates a new node and squeezes it in at a specific spot/index.
+# * insert(index, value) ==> Creates a new node and squeezes it in at a specific spot/index.
 
 
 class Node:
@@ -64,7 +64,7 @@ class DoublyLinkedList:
         if index < 0 or index > self.length:
             return False
 
-        # case2: insert new node at index:0
+        # case2: insert new node at index:0 (empty DLL?)
         if index == 0:
             return self.prepend(value)
 

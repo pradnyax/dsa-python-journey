@@ -1,4 +1,4 @@
-# remove(index) ==>  Pulls out a node from a specific spot/index in DLL.
+# * remove(index) ==>  Pulls out a node from a specific spot/index in DLL.
 
 
 class Node:

@@ -1,5 +1,5 @@
-# pop first ==> Removes the first node and returns it.
-# Time complexity ==> O(1)
+# * pop first ==> Removes the first node and returns it.
+# * Time complexity ==> O(1)
 
 
 class Node:

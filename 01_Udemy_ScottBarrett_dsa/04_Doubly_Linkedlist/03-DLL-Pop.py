@@ -36,13 +36,13 @@ class DoublyLinkedList:
         # edge case1: DLL is empty
         if self.length == 0:
             return None
-        #  edge case2: DLL has 2 or more items/node
+        #  normal case: DLL has 2 or more nodes
         temp = self.tail
         self.tail = self.tail.prev
         self.tail.next = None       # this will break the connection
         temp.prev = None            # complete break now
         self.length -= 1
-        # edge case3: DLL has only 1 item
+        # edge case2: DLL has only 1 node
         # NOTE: this self.length ==0 , this is after we decremented the length by 1.
         if self.length == 0:
             self.head = None

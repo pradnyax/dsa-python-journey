@@ -1,5 +1,5 @@
-# get(index) ==> this is a index-based method.
-#            ==> Finds and returns the node at a specific position/index.
+# * get(index) ==> this is a index-based method.
+# *           ==> Finds and returns the node at a specific position/index.
 
 
 class Node:

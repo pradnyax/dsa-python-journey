@@ -1,4 +1,4 @@
-# prepend(value) ==> Adds a new node to the very beginning of the list.
+# * prepend(value) ==> Adds a new node to the very beginning of the list.
 
 
 class Node:
@@ -56,8 +56,8 @@ class DoublyLinkedList:
             self.tail = new_node
         # edge case2: DLL has 1 or more nodes/items.
         else:
-            new_node.next = self.head # type: ignore
-            self.head.prev = new_node # type: ignore
+            new_node.next = self.head  # type: ignore
+            self.head.prev = new_node  # type: ignore
             self.head = new_node
         self.length += 1
         return True

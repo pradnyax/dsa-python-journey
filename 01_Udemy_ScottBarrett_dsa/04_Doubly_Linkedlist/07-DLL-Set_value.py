@@ -1,4 +1,4 @@
-# set(index, value) ==> Finds a node at an index and updates its data.
+# * set(index, value) ==> Finds a node at an index and updates its data.
 
 
 class Node:
